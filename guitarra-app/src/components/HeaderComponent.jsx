@@ -1,6 +1,8 @@
 import React from 'react'
 
-const HeaderComponent = () => {
+const HeaderComponent = ({dataGuitar=[]}) => {
+    console.log(dataGuitar);
+    
   return (
     <>
     <header className="py-5 header">

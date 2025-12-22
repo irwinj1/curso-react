@@ -3,7 +3,9 @@ import HeaderComponent from './components/HeaderComponent'
 import FooterComponent from './components/FooterComponent'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const handleAddToCart = () => {
+    console.log("Producto agregado al carrito");
+  }
 
   return (
     <>
@@ -24,6 +26,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100"
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -39,6 +42,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -54,6 +58,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -69,6 +74,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -84,6 +90,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -99,6 +106,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -114,6 +122,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -128,6 +137,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -142,6 +152,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -156,6 +167,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -170,6 +182,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
@@ -184,6 +197,7 @@ function App() {
                     <button 
                         type="button"
                         className="btn btn-dark w-100 "
+                        onClick={handleAddToCart}
                     >Agregar al Carrito</button>
                 </div>
             </div>
